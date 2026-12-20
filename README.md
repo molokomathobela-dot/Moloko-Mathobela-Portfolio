@@ -111,7 +111,6 @@ My long-term professional direction is Strategic Data & Insights, bringing toget
 ## Connect with me
 
 - **Portfolio:** https://moloko-insights-hub.lovable.app
-- LinkedIn: [Add LinkedIn URL]
-- Email: [Add professional email]
+- Email: molokomathobela@gmail.com
 
 *Turning business information into insight, and insight into better decisions.*
